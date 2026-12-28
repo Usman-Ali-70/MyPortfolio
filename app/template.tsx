@@ -35,7 +35,7 @@ export default function Template({ children }: { children: React.ReactNode }) {
     <AnimatePresence mode="wait">
       <motion.div
         key={pathname}
-        className="h-full w-full overflow-hidden"
+        className="min-h-[100dvh] w-full overflow-visible xl:h-full xl:overflow-hidden"
         variants={pageVariants}
         initial="hidden"
         animate="enter"

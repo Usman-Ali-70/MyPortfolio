@@ -42,7 +42,7 @@ const Nav: React.FC = () => {
       aria-label="Main navigation"
     >
       {/* Inner Container - Glassmorphism style, sticky bottom on mobile & desktop */}
-      <div className="flex w-full xl:flex-col items-center justify-between xl:justify-center gap-y-10 px-4 md:px-20 xl:px-0 h-[72px] xl:h-max py-8 bg-black/60 backdrop-blur-xl text-2xl xl:text-xl xl:rounded-full border-t border-white/10 xl:border-t-0 xl:border-l xl:border-r shadow-[0_-4px_30px_rgba(0,0,0,0.3)] xl:shadow-none xl:bg-white/10 xl:backdrop-blur-sm">
+      <div className="flex w-full xl:flex-col items-center justify-between xl:justify-center gap-y-10 px-4 md:px-20 xl:px-0 h-[calc(72px_+_env(safe-area-inset-bottom))] xl:h-max pb-[env(safe-area-inset-bottom)] xl:pb-0 bg-black/60 backdrop-blur-xl text-2xl xl:text-xl xl:rounded-full border-t border-white/10 xl:border-t-0 xl:border-l xl:border-r shadow-[0_-4px_30px_rgba(0,0,0,0.3)] xl:shadow-none xl:bg-white/10 xl:backdrop-blur-sm">
         {navData.map((link, i) => {
           const isActive = pathname === link.path;
 

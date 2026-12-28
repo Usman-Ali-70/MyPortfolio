@@ -36,7 +36,7 @@ const ContactPage = () => {
   };
 
   return (
-    <div className="h-full bg-primary/30 overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none pt-24 pb-28 xl:pt-0 xl:pb-0 flex items-start xl:items-center">
+    <div className="min-h-full bg-primary/30 overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none pt-24 pb-28 xl:pt-0 xl:pb-0 flex items-start xl:items-center">
       <div className="container mx-auto text-center xl:text-left flex items-center justify-center px-4 md:px-0 py-8">
         {/* Text & Form */}
         <div className="flex flex-col w-full max-w-[700px]">

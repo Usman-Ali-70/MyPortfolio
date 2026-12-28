@@ -15,7 +15,7 @@ interface ServicesClientProps {
 const ServicesClient: React.FC<ServicesClientProps> = ({ services }) => {
     const displayServices = services || [];
     return (
-        <div className="relative h-full bg-primary/30 flex items-start xl:items-center overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none pt-24 pb-28 xl:pt-0 xl:pb-0">
+        <div className="relative min-h-full bg-primary/30 flex items-start xl:items-center overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none pt-24 pb-28 xl:pt-0 xl:pb-0">
 
             {/* Decorative elements - fixed/sticky at bottom on all devices */}
             <div className="fixed bottom-[72px] xl:bottom-0 -right-8 xl:-right-16 opacity-40 xl:opacity-50 select-none pointer-events-none z-[15]">

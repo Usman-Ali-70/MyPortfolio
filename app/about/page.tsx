@@ -156,7 +156,7 @@ const AboutPage = () => {
   const [index, setIndex] = useState<number>(0);
 
   return (
-    <div className="relative h-full bg-primary/30 flex flex-col xl:flex-row xl:items-center text-center xl:text-left overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none">
+    <div className="relative min-h-full bg-primary/30 flex flex-col xl:flex-row xl:items-center text-center xl:text-left overflow-y-auto overflow-x-hidden scrollbar-hide overscroll-none">
       {/* Circles - fixed/sticky at bottom-right on all devices */}
       <div className="fixed bottom-[72px] xl:bottom-0 -right-8 xl:-right-16 opacity-40 xl:opacity-50 select-none pointer-events-none z-[15]">
         <Circles />

@@ -126,7 +126,7 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
       </head>
-      <body className="h-full font-sora bg-secondary text-white/80 overflow-hidden overscroll-none">
+      <body className="font-sora bg-secondary text-white/80">
         <Layout>{children}</Layout>
         <GoogleAnalytics gaId="G-85LF3R60KM" />
         <GoogleTagManager gtmId="GTM-N89QF3RJ" />
