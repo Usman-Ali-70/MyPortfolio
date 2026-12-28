@@ -8,7 +8,7 @@ import { fadeIn } from "@/variants";
 
 const Home = () => {
   return (
-    <div className="relative bg-primary/60 h-full w-full overflow-hidden flex flex-col xl:flex-row">
+    <div className="relative bg-primary/60 min-h-full w-full overflow-visible flex flex-col xl:flex-row pb-28 xl:pb-0 xl:h-full xl:overflow-hidden">
 
       {/* Backgrounds */}
       <div className="absolute inset-0 z-0 pointer-events-none">

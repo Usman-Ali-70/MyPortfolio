@@ -28,7 +28,7 @@ const WhatsAppButton: React.FC = () => {
     }, []);
 
     return (
-        <div className="fixed bottom-[84px] xl:bottom-8 right-4 xl:right-8 z-[70] font-sora">
+        <div className="fixed bottom-[calc(84px_+_env(safe-area-inset-bottom))] xl:bottom-8 right-4 xl:right-8 z-[70] font-sora">
             <AnimatePresence>
                 {isOpen && (
                     <motion.div

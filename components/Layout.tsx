@@ -14,9 +14,7 @@ interface LayoutProps {
 
 const Layout: React.FC<LayoutProps> = ({ children }) => {
   return (
-    <main
-      className="page bg-site text-white bg-cover bg-no-repeat font-sora relative h-full overflow-hidden"
-    >
+    <main className="page bg-site text-white bg-cover bg-no-repeat font-sora relative xl:h-full">
       {/* Subtle Vignette Overlay - Makes the content "pop" from the background */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/40 pointer-events-none z-0" />
 
@@ -29,7 +27,7 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
       <WhatsAppButton />
 
       {/* Main content container - full viewport, no extra scroll layers */}
-      <div className="relative z-10 h-full w-full overflow-hidden">
+      <div className="relative z-10 min-h-[100dvh] w-full overflow-visible xl:h-full xl:overflow-hidden">
         {children}
       </div>
     </main>

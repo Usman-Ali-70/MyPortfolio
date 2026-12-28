@@ -7,17 +7,17 @@
    ========================================= */
 html {
   @apply w-full bg-secondary;
-  height: 100%;
-  overflow: hidden;
-  overscroll-behavior: none;
+  min-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
 
 body {
   @apply w-full bg-secondary leading-relaxed;
-  height: 100%;
-  overflow: hidden;
-  overscroll-behavior: none;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: auto;
 }
 
 /* Force GPU compositing for smoother animations */
@@ -67,8 +67,8 @@ body {
 @layer base {
   .page {
     @apply w-full;
-    height: 100%;
-    overflow: hidden;
+    min-height: 100dvh;
+    overflow-x: hidden;
   }
 
   /* Tighter tracking for a more modern, premium heading style */
@@ -102,6 +102,18 @@ body {
 
   .textarea {
     @apply w-full h-[180px] p-6 rounded-lg resize-none;
+  }
+}
+
+@media (min-width: 1280px) {
+  html,
+  body {
+    height: 100%;
+  }
+
+  .page {
+    height: 100%;
+    min-height: 0;
   }
 }
 
